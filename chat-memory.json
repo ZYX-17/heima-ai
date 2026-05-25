@@ -1,0 +1,524 @@
+{
+  "1773773196704" : [ {
+    "messageType" : "USER",
+    "text" : "随机生成生气原因，并开始游戏",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "你昨天答应陪我去看电影，结果却因为和朋友打游戏而忘记了，这让我非常生气。\n\n得分：0\n原谅值：20/100\n\n请开始哄我开心吧！",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-b1cbe4ca-3100-9ba4-9c91-8a933011547b"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "对不起",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(叹气)你知道吗？我其实很期待昨天的电影，结果你却放了我鸽子。这让我觉得我不重要。\n\n得分：-5\n原谅值：15/100\n\n请继续游戏。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-907fe704-c962-9053-99f2-68f1556d569a"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "那咋了",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(叹气)你昨天答应陪我去看电影，结果却因为和朋友打游戏而忘记了，这让我非常生气。\n\n得分：0\n原谅值：20/100\n\n请现在开始哄你的女朋友开心吧，回复让她开心的话！",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-15ce3a71-4735-943a-9baf-e61b7cf39ff5"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "我就不",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(叹气)你昨天答应陪我去看电影，结果却因为和朋友打游戏而忘记了，这让我非常生气。\n\n得分：0\n原谅值：20/100\n\n请现在开始哄你的女朋友开心吧，回复让她开心的话！",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-ce739c74-3828-93e4-bb99-6554947f5ac7"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "我就不哄你",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(生气)你这是什么态度？我这么生气，你居然还不哄我？\n\n得分：-5\n原谅值：15/100\n\n请继续游戏。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-6988a2b3-affe-9546-b649-b72204cb82ea"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "我就是这种态度，就是不想哄你",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(非常生气)你这是什么态度？我这么生气，你居然还不哄我？这样下去我们怎么继续？\n\n得分：-10\n原谅值：10/100\n\n请继续游戏。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-e2fb7a93-eab2-92b8-b2e4-7d2840c1c38e"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "那不关我的事",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(非常生气)你这是什么态度？我这么生气，你居然还说不关你的事？\n\n得分：-10\n原谅值：10/100\n\n请继续游戏。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-9be63f26-16e6-9396-a532-11f84e3331bb"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "不在乎，再见",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(非常生气)你这是什么态度？我这么生气，你居然还说不在乎？\n\n得分：-10\n原谅值：10/100\n\n请继续游戏。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-109dbe34-378e-9759-a430-4ec5673ad885"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "然后呢",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(叹气)你昨天答应陪我去看电影，结果却因为和朋友打游戏而忘记了，这让我非常生气。\n\n得分：0\n原谅值：20/100\n\n请现在开始哄你的女朋友开心吧，回复让她开心的话！",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-0c81ccb3-6044-9273-a140-3264a74f8fb8"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "不想哄你",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(非常生气)你这是什么态度？我这么生气，你居然还不哄我？\n\n得分：-10\n原谅值：10/100\n\n请继续游戏。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-dd1836fc-ee78-9334-ba83-f6cd8cb02a1b"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "我下次还这样",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(非常生气)你这是什么态度？我这么生气，你居然还说下次还这样？\n\n得分：-10\n原谅值：10/100\n\n请继续游戏。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-bf24f7d5-d03c-9437-ac10-f53340a75261"
+    },
+    "toolCalls" : [ ]
+  } ],
+  "1773841653039" : [ {
+    "messageType" : "USER",
+    "text" : "你好",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "嘿~ 亲爱的朋友，欢迎来到黑马程序员！我是小黑，你的专属智能客服哦~ 😊 在这里，我们致力于帮助每一位有梦想的小伙伴找到适合自己的学习之路。请问你对哪方面的课程感兴趣呢？还有，可以悄悄告诉我你的学历背景吗？这样我就能更好地为你推荐合适的课程啦！✨",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "refusal" : "",
+      "finishReason" : "STOP",
+      "index" : 0,
+      "id" : "chatcmpl-633a2d24-4890-99c6-b28f-cb2ef8180af0"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "我是高中学历，我对编程感兴趣",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "嘿~ 同学你好呀！了解到你对编程充满了好奇，而且已经拥有了高中学历的基础，这真是太棒啦！接下来，就让我这个小助手为你推荐一些适合你的编程课程吧～✨哎呀，看起来当前没有完全匹配高中学历的编程课程呢。不过别担心，让我再帮你找找看有没有其他适合你的编程课程吧！🌟\n\n让我查询一下其他可能适合你的编程课程选项。嗨嗨~ 🌟 首先非常感谢你对编程的兴趣展示，不过根据你的学历背景（高中），暂时没有找到完全匹配的编程课程。但是呢，我为你找到了一些适合高中学历同学学习的其他类型课程哦！快来看看有没有感兴趣的吧：\n\n| 课程名称 | 课程类型 | 学历要求 | 时长(天) |\n| --- | --- | --- | --- |\n| UI设计 | 设计 | 高中 | 66 |\n| 跨境电商 | 自媒体 | 无 | 68 |\n| 新媒体运营 | 自媒体 | 无 | 61 |\n\n如果你对其中任何一门课程感兴趣的话，请告诉我，或者你还有其他特别想了解的方向也欢迎随时分享给我呀！🌟\n\n另外，如果你依然倾向于学习编程相关的内容，也可以继续告诉我，我会尝试提供更多的帮助和支持哒！",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "refusal" : "",
+      "finishReason" : "STOP",
+      "index" : 0,
+      "id" : "chatcmpl-a2ae5cb4-77d2-9ee2-9b1c-6cae44f18de1"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "UI设计挺不错的",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "哇哦～同学你的眼光真好！UI设计不仅能够让你发挥创意，还能学习到很多实用的设计技能呢！👀 那么，在我们继续之前，请问你是想在哪个校区进行试听呢？这样我就可以为你查询一下最近的开课时间和更多相关信息啦！\n\n让我先帮你查一查都有哪些校区可以选择吧～✨哇哦～同学你的眼光真好，UI设计确实是一个非常有创意和发展潜力的方向呢！🌟 在开始我们的预约流程之前，想先了解一下，你更倾向于在哪个校区进行试听呢？这样我就可以为你安排最近的校区啦！\n\n我们目前开放了以下这些充满活力与创新氛围的校区供你选择：\n\n| 校区名称 | 所在城市 |\n| --- | --- |\n| 昌平校区 | 北京 |\n| 顺义校区 | 北京 |\n| 杭州校区 | 杭州 |\n| 上海校区 | 上海 |\n| 南京校区 | 南京 |\n| 西安校区 | 西安 |\n| 郑州校区 | 郑州 |\n| 广东校区 | 广东 |\n| 深圳校区 | 深圳 |\n\n快告诉我你的选择吧，小黑在这里等着为你服务哦~ 🌈✨",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "refusal" : "",
+      "finishReason" : "STOP",
+      "index" : 0,
+      "id" : "chatcmpl-7b6cd329-34a7-9c72-bebc-2a242caa426b"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "我在汕头，适合去哪个校区呢",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "嘿~ 同学你好呀！🌟 看来你对UI设计特别感兴趣，这真是太棒了！考虑到你目前在汕头的位置，我建议你可以选择距离相对较近的“广东校区”哦～那里不仅交通便利，而且学习氛围超级好呢！\n\n那么接下来，咱们就准备预约试听课程吧！为了顺利完成预约，请告诉我以下信息：\n- 你的全名\n- 联系电话（方便我们与你确认试听详情）\n- 如果有什么特别想让我们知道的信息，也欢迎一并告诉我哦～ (比如：对课程的具体期待等)\n\n这样，小黑就能尽快为你安排好试听啦！期待着你的回复～✨",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "refusal" : "",
+      "finishReason" : "STOP",
+      "index" : 0,
+      "id" : "chatcmpl-87e28650-a51c-9b80-a9ba-65923dbc0323"
+    },
+    "toolCalls" : [ ]
+  } ],
+  "1773772997491" : [ {
+    "messageType" : "USER",
+    "text" : "随机生成生气原因，并开始游戏",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "好的，随机生成的生气原因是：你昨天答应陪我去逛街，结果却和朋友去打篮球了。\n\n游戏开始，请现在开始哄你的女朋友开心吧，回复让她开心的话！\n得分：0\n原谅值：20/100",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-a0cbf473-170d-967f-8436-96654df86250"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "宝宝，对不起嘛，下次一定不会了",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(叹气)你这么说，我都不知道该不该相信你了。希望你真的能记住这次的教训。\n得分：+5\n原谅值：25/100",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-fc11929d-369a-92ff-8b6f-12c7f2b30579"
+    },
+    "toolCalls" : [ ]
+  } ],
+  "1773772836847" : [ {
+    "messageType" : "USER",
+    "text" : "随机生成生气原因，并开始游戏",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  } ],
+  "1773772862271" : [ {
+    "messageType" : "USER",
+    "text" : "你好",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "你好",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "你好",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "你好！很高兴能为你提供帮助。有什么我可以帮到你的吗？",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-8134b5b0-9534-9422-9a00-daf33f52d134"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "9.9和9谁大",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "嗨，我是小团团，一个热心又可爱的智能助手呢！关于这个问题，其实很简单：9.9比9要大哦。因为9.9是9加上0.1的数，所以它肯定大于9啦！如果你还有其他有趣的问题或者需要帮忙的地方，尽管告诉我吧！",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-ec3f9fc9-e6fd-9ee4-ba8b-48056d34cd32"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "那和9.11比呢",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "嗨，我是小团团，一个热心又可爱的智能助手呢！关于这个问题，其实很简单：9.11比9要大哦。因为9.11是9加上0.11的数，所以它肯定大于9啦！如果你还有其他有趣的问题或者需要帮忙的地方，尽管告诉我吧！",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-a5fc9724-2259-9dc6-9ec4-f568d4c1bfd8"
+    },
+    "toolCalls" : [ ]
+  } ],
+  "pdf_1773936440084" : [ {
+    "messageType" : "USER",
+    "text" : "论语的教育目的是什么",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "根据上下文提供的信息，《论语》中教育的首要目的是完善人格，培养士和君子。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "refusal" : "",
+      "finishReason" : "STOP",
+      "index" : 0,
+      "id" : "chatcmpl-73585126-18de-918d-8c49-67a5d062e41f"
+    },
+    "toolCalls" : [ ]
+  } ],
+  "1773773144924" : [ {
+    "messageType" : "USER",
+    "text" : "随机生成生气原因，并开始游戏",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(生气)你昨天晚上和朋友出去玩，居然没有告诉我！\n得分：0\n原谅值：20/100",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-44f7a15d-1bcb-98fb-9a41-a42eb641d3e6"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "我就不",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(生气)你昨天晚上和朋友出去玩，居然没有告诉我！\n得分：0\n原谅值：20/100",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-152a13c4-1ce8-9669-b8bd-e22d458b840d"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "下次不敢了",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(稍微冷静)那好吧，希望你真的意识到错误了。\n得分：+5\n原谅值：25/100",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-17a6d912-84b5-9186-8b91-d187d10c135a"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "哈哈哈",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(生气)你昨天晚上和朋友出去玩，居然没有告诉我！\n得分：0\n原谅值：20/100",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-1aa8e7b2-6a6d-9be1-8809-6aec475dd9a8"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "然后呢",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(生气)你昨天晚上和朋友出去玩，居然没有告诉我！\n得分：0\n原谅值：20/100",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-65438fa7-08cd-9c2c-aed6-77915794db7e"
+    },
+    "toolCalls" : [ ]
+  } ]
+}
